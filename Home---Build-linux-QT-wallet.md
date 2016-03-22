@@ -4,7 +4,7 @@ How to compile the linux QT wallet
 
 if your root user just copy paste apt-get install git qt5-default qt5-qmake qtbase5-dev-tools qttools5-dev-tools build-essential libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev libssl-dev libdb++-dev libminiupnpc-dev libqrencode-dev
 
-if your a non root user put sudo in front of all commands here
+if your a non root user put sudo in front of all commands here.
 On your home directory.
 
 git clone https://github.com/sooncoin/corgicoinnew corgicoin
